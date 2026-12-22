@@ -23,3 +23,4 @@ https://thanor.ai
 https://geometric-art.com/
 https://canvasui.dev/
 https://www.boardui.com/
+https://base-ui.com/

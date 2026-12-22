@@ -6,7 +6,7 @@ A curated visual directory of frontend component libraries, motion toolkits, des
 
 ## Contents
 
-- [Component Libraries & Registries](#component-libraries--registries) (10)
+- [Component Libraries & Registries](#component-libraries--registries) (11)
 - [Motion, WebGL & Creative Visuals](#motion-webgl--creative-visuals) (3)
 - [AI-Ready Prompts, Templates & Design Kits](#ai-ready-prompts-templates--design-kits) (5)
 - [Design Inspiration & Directories](#design-inspiration--directories) (3)
@@ -39,6 +39,14 @@ A headless, state-machine-powered UI library offering 45+ accessible, unstyled c
 
 <a href="https://ark-ui.com/">
   <img src="assets/screenshots/ark-ui-com.webp" alt="Ark UI landing hero" width="720" />
+</a>
+
+### [Base UI](https://base-ui.com/)
+
+An unstyled, accessible React UI component library from the creators of Radix, Floating UI, and Material UI. Built for composability, consistency, and complete styling flexibility when crafting custom web apps and design systems.
+
+<a href="https://base-ui.com/">
+  <img src="assets/screenshots/base-ui-com.webp" alt="Base UI landing hero" width="720" />
 </a>
 
 ### [Bencho](https://bencho.dev/)
